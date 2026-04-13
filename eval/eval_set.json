@@ -1,0 +1,107 @@
+[
+  {
+    "id": "F01",
+    "category": "factual_retrieval",
+    "question": "What are the four risk levels defined by the EU AI Act?",
+    "expected_intent": "factual_question",
+    "expected_keywords": ["unacceptable", "high-risk", "limited", "minimal"]
+  },
+  {
+    "id": "F02",
+    "category": "factual_retrieval",
+    "question": "What penalties does the EU AI Act impose for non-compliance with prohibited AI practices?",
+    "expected_intent": "factual_question",
+    "expected_keywords": ["35 million", "7%"]
+  },
+  {
+    "id": "F03",
+    "category": "factual_retrieval",
+    "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+    "expected_intent": "factual_question",
+    "expected_keywords": ["govern", "map", "measure", "manage"]
+  },
+  {
+    "id": "F04",
+    "category": "factual_retrieval",
+    "question": "What documentation is required for high-risk AI systems under the EU AI Act?",
+    "expected_intent": "factual_question",
+    "expected_keywords": ["technical documentation", "risk management", "logging"]
+  },
+  {
+    "id": "F05",
+    "category": "factual_retrieval",
+    "question": "What severity levels are defined in the AI incident response framework?",
+    "expected_intent": "factual_question",
+    "expected_keywords": ["critical", "high", "medium", "low"]
+  },
+  {
+    "id": "G01",
+    "category": "gap_analysis",
+    "question": "What controls are missing for a credit-scoring AI system used to evaluate loan applications?",
+    "expected_intent": "gap_analysis",
+    "expected_keywords": ["missing", "control", "risk"]
+  },
+  {
+    "id": "G02",
+    "category": "gap_analysis",
+    "question": "Generate a compliance gap checklist for a facial recognition system used at building entrances.",
+    "expected_intent": "gap_analysis",
+    "expected_keywords": ["checklist", "gap", "compliance"]
+  },
+  {
+    "id": "G03",
+    "category": "gap_analysis",
+    "question": "What remediation steps are needed for an AI hiring tool that has no bias assessment?",
+    "expected_intent": "gap_analysis",
+    "expected_keywords": ["bias", "remediation", "missing"]
+  },
+  {
+    "id": "G04",
+    "category": "gap_analysis",
+    "question": "Identify gaps in our AI governance for a chatbot handling customer complaints.",
+    "expected_intent": "gap_analysis",
+    "expected_keywords": ["gap", "missing"]
+  },
+  {
+    "id": "G05",
+    "category": "gap_analysis",
+    "question": "What controls are missing if we deploy an AI system without post-market monitoring?",
+    "expected_intent": "gap_analysis",
+    "expected_keywords": ["post-market", "monitoring", "missing"]
+  },
+  {
+    "id": "C01",
+    "category": "comparison",
+    "question": "Compare our internal AI policy with the EU AI Act requirements for high-risk systems.",
+    "expected_intent": "policy_comparison",
+    "expected_keywords": ["compare", "internal", "eu ai act"]
+  },
+  {
+    "id": "C02",
+    "category": "comparison",
+    "question": "How does our vendor risk guideline align with the NIST AI RMF?",
+    "expected_intent": "policy_comparison",
+    "expected_keywords": ["vendor", "nist", "align"]
+  },
+  {
+    "id": "C03",
+    "category": "comparison",
+    "question": "Compare the incident response framework with the EU AI Act's reporting obligations.",
+    "expected_intent": "policy_comparison",
+    "expected_keywords": ["incident", "reporting", "compare"]
+  },
+  {
+    "id": "C04",
+    "category": "comparison",
+    "question": "What does our internal policy cover that the model governance checklist does not?",
+    "expected_intent": "policy_comparison",
+    "expected_keywords": ["internal policy", "checklist", "cover"]
+  },
+  {
+    "id": "C05",
+    "category": "comparison",
+    "question": "Compare our risk classification tiers with the EU AI Act risk levels and identify misalignments.",
+    "expected_intent": "policy_comparison",
+    "expected_keywords": ["risk", "classification", "compare"]
+  }
+]

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.git/
+.gitignore
+.pytest_cache/
+.cache/
+.claude/
+.env
+data/processed/
+artifacts/
+*.pdf

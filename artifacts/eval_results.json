@@ -1,0 +1,221 @@
+{
+  "summary": {
+    "answer_relevance": 0.551,
+    "citation_presence": 1.0,
+    "route_correctness": 1.0,
+    "retrieval_hit_rate": 0.512,
+    "completion_success": 1.0
+  },
+  "results": [
+    {
+      "id": "F01",
+      "question": "What are the four risk levels defined by the EU AI Act?",
+      "intent": "factual_question",
+      "route": "rag_only",
+      "confidence": 0.75,
+      "metrics": {
+        "answer_relevance": 0.25,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.5,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "F02",
+      "question": "What penalties does the EU AI Act impose for non-compliance with prohibited AI practices?",
+      "intent": "factual_question",
+      "route": "rag_only",
+      "confidence": 0.75,
+      "metrics": {
+        "answer_relevance": 0.0,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.0,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "F03",
+      "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+      "intent": "factual_question",
+      "route": "rag_only",
+      "confidence": 0.75,
+      "metrics": {
+        "answer_relevance": 0.25,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 1.0,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "F04",
+      "question": "What documentation is required for high-risk AI systems under the EU AI Act?",
+      "intent": "factual_question",
+      "route": "rag_only",
+      "confidence": 0.75,
+      "metrics": {
+        "answer_relevance": 0.33,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.33,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "F05",
+      "question": "What severity levels are defined in the AI incident response framework?",
+      "intent": "factual_question",
+      "route": "rag_only",
+      "confidence": 0.75,
+      "metrics": {
+        "answer_relevance": 0.25,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.5,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "G01",
+      "question": "What controls are missing for a credit-scoring AI system used to evaluate loan applications?",
+      "intent": "gap_analysis",
+      "route": "tool_then_rag",
+      "confidence": 0.8,
+      "metrics": {
+        "answer_relevance": 1.0,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "G02",
+      "question": "Generate a compliance gap checklist for a facial recognition system used at building entrances.",
+      "intent": "gap_analysis",
+      "route": "tool_then_rag",
+      "confidence": 0.8,
+      "metrics": {
+        "answer_relevance": 0.33,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.33,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "G03",
+      "question": "What remediation steps are needed for an AI hiring tool that has no bias assessment?",
+      "intent": "gap_analysis",
+      "route": "tool_then_rag",
+      "confidence": 0.8,
+      "metrics": {
+        "answer_relevance": 0.67,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "G04",
+      "question": "Identify gaps in our AI governance for a chatbot handling customer complaints.",
+      "intent": "gap_analysis",
+      "route": "tool_then_rag",
+      "confidence": 0.8,
+      "metrics": {
+        "answer_relevance": 0.5,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.0,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "G05",
+      "question": "What controls are missing if we deploy an AI system without post-market monitoring?",
+      "intent": "gap_analysis",
+      "route": "tool_then_rag",
+      "confidence": 0.8,
+      "metrics": {
+        "answer_relevance": 1.0,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "C01",
+      "question": "Compare our internal AI policy with the EU AI Act requirements for high-risk systems.",
+      "intent": "policy_comparison",
+      "route": "rag_then_tool",
+      "confidence": 0.78,
+      "metrics": {
+        "answer_relevance": 0.67,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "C02",
+      "question": "How does our vendor risk guideline align with the NIST AI RMF?",
+      "intent": "policy_comparison",
+      "route": "rag_then_tool",
+      "confidence": 0.78,
+      "metrics": {
+        "answer_relevance": 0.67,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "C03",
+      "question": "Compare the incident response framework with the EU AI Act's reporting obligations.",
+      "intent": "policy_comparison",
+      "route": "rag_then_tool",
+      "confidence": 0.78,
+      "metrics": {
+        "answer_relevance": 0.67,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "C04",
+      "question": "What does our internal policy cover that the model governance checklist does not?",
+      "intent": "policy_comparison",
+      "route": "rag_then_tool",
+      "confidence": 0.78,
+      "metrics": {
+        "answer_relevance": 1.0,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.33,
+        "completion_success": 1.0
+      }
+    },
+    {
+      "id": "C05",
+      "question": "Compare our risk classification tiers with the EU AI Act risk levels and identify misalignments.",
+      "intent": "policy_comparison",
+      "route": "rag_then_tool",
+      "confidence": 0.78,
+      "metrics": {
+        "answer_relevance": 0.67,
+        "citation_presence": 1.0,
+        "route_correctness": 1.0,
+        "retrieval_hit_rate": 0.67,
+        "completion_success": 1.0
+      }
+    }
+  ]
+}

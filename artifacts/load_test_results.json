@@ -1,0 +1,719 @@
+{
+  "summary": {
+    "total_queries": 100,
+    "success_rate": 1.0,
+    "avg_latency_s": 0.059,
+    "p50_latency_s": 0.03,
+    "p95_latency_s": 0.039,
+    "min_latency_s": 0.012,
+    "max_latency_s": 2.965,
+    "route_counts": {
+      "tool_then_rag": 15,
+      "rag_only": 58,
+      "rag_then_tool": 18,
+      "out_of_scope": 9
+    }
+  },
+  "details": [
+    {
+      "i": 0,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 2.9652,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 1,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0331,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 2,
+      "query": "What controls are missing for a credit-scoring AI?",
+      "latency": 0.0321,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 3,
+      "query": "Compare our incident response with EU reporting obligations.",
+      "latency": 0.0308,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 4,
+      "query": "How does vendor risk assessment work?",
+      "latency": 0.0329,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 5,
+      "query": "What is the weather today?",
+      "latency": 0.0156,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 6,
+      "query": "What penalties apply for non-compliance?",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 7,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0305,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 8,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0367,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 9,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.0337,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 10,
+      "query": "What remediation steps apply for missing bias assessment?",
+      "latency": 0.0313,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 11,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0274,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 12,
+      "query": "What are the trustworthiness characteristics in NIST?",
+      "latency": 0.0331,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 13,
+      "query": "Summarize the NIST AI RMF.",
+      "latency": 0.0305,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 14,
+      "query": "What incident severity levels are defined?",
+      "latency": 0.0148,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 15,
+      "query": "What controls are missing for a credit-scoring AI?",
+      "latency": 0.0318,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 16,
+      "query": "Compare our incident response with EU reporting obligations.",
+      "latency": 0.0386,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 17,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0308,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 18,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 19,
+      "query": "What is conformity assessment?",
+      "latency": 0.0275,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 20,
+      "query": "What are the trustworthiness characteristics in NIST?",
+      "latency": 0.0273,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 21,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0315,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 22,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0298,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 23,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0295,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 24,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0318,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 25,
+      "query": "What penalties apply for non-compliance?",
+      "latency": 0.0301,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 26,
+      "query": "What are our internal policy risk tiers?",
+      "latency": 0.0285,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 27,
+      "query": "What is the weather today?",
+      "latency": 0.0135,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 28,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0305,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 29,
+      "query": "What controls are missing for a credit-scoring AI?",
+      "latency": 0.035,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 30,
+      "query": "What is the weather today?",
+      "latency": 0.0269,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 31,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.0836,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 32,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0438,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 33,
+      "query": "What penalties apply for non-compliance?",
+      "latency": 0.0306,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 34,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0314,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 35,
+      "query": "What documentation obligations apply to high-risk AI systems?",
+      "latency": 0.0282,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 36,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0274,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 37,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 38,
+      "query": "How should we handle AI vendor contracts?",
+      "latency": 0.0289,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 39,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0295,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 40,
+      "query": "Summarize the NIST AI RMF.",
+      "latency": 0.0269,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 41,
+      "query": "What incident severity levels are defined?",
+      "latency": 0.0135,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 42,
+      "query": "What is conformity assessment?",
+      "latency": 0.0272,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 43,
+      "query": "What are our internal policy risk tiers?",
+      "latency": 0.0298,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 44,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0294,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 45,
+      "query": "How should we handle AI vendor contracts?",
+      "latency": 0.031,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 46,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0397,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 47,
+      "query": "How does vendor risk assessment work?",
+      "latency": 0.0293,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 48,
+      "query": "What incident severity levels are defined?",
+      "latency": 0.0135,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 49,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0327,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 50,
+      "query": "What is conformity assessment?",
+      "latency": 0.0286,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 51,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.0309,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 52,
+      "query": "What incident severity levels are defined?",
+      "latency": 0.0142,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 53,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0318,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 54,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.0282,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 55,
+      "query": "How should we handle AI vendor contracts?",
+      "latency": 0.0273,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 56,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0299,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 57,
+      "query": "What are our internal policy risk tiers?",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 58,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0312,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 59,
+      "query": "What are our internal policy risk tiers?",
+      "latency": 0.0303,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 60,
+      "query": "What controls are missing for a credit-scoring AI?",
+      "latency": 0.0292,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 61,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0304,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 62,
+      "query": "What is the weather today?",
+      "latency": 0.0139,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 63,
+      "query": "How should we handle AI vendor contracts?",
+      "latency": 0.0306,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 64,
+      "query": "Compare our incident response with EU reporting obligations.",
+      "latency": 0.0334,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 65,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0303,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 66,
+      "query": "Compare our incident response with EU reporting obligations.",
+      "latency": 0.0324,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 67,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0366,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 68,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0322,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 69,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0337,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 70,
+      "query": "What incident severity levels are defined?",
+      "latency": 0.0125,
+      "success": true,
+      "route": "out_of_scope"
+    },
+    {
+      "i": 71,
+      "query": "What controls are missing for a credit-scoring AI?",
+      "latency": 0.0316,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 72,
+      "query": "What are the trustworthiness characteristics in NIST?",
+      "latency": 0.0307,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 73,
+      "query": "What is conformity assessment?",
+      "latency": 0.0274,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 74,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0295,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 75,
+      "query": "Summarize the NIST AI RMF.",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 76,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.0286,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 77,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.0298,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 78,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.0278,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 79,
+      "query": "Summarize the model governance checklist.",
+      "latency": 0.0325,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 80,
+      "query": "What is conformity assessment?",
+      "latency": 0.0291,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 81,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.0306,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 82,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0301,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 83,
+      "query": "Does a chatbot count as high-risk under the EU AI Act?",
+      "latency": 0.0296,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 84,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.0302,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 85,
+      "query": "What is conformity assessment?",
+      "latency": 0.0279,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 86,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0299,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 87,
+      "query": "What is conformity assessment?",
+      "latency": 0.0275,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 88,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0298,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 89,
+      "query": "What are the high-risk categories under the EU AI Act?",
+      "latency": 0.031,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 90,
+      "query": "Explain the GOVERN function of NIST AI RMF.",
+      "latency": 0.028,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 91,
+      "query": "Summarize the NIST AI RMF.",
+      "latency": 0.0291,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 92,
+      "query": "Summarize the NIST AI RMF.",
+      "latency": 0.0309,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 93,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.0287,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 94,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0302,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 95,
+      "query": "Generate a gap analysis checklist for a hiring tool.",
+      "latency": 0.0295,
+      "success": true,
+      "route": "tool_then_rag"
+    },
+    {
+      "i": 96,
+      "query": "What are the pre-deployment review steps?",
+      "latency": 0.028,
+      "success": true,
+      "route": "rag_only"
+    },
+    {
+      "i": 97,
+      "query": "Compare our incident response with EU reporting obligations.",
+      "latency": 0.0291,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 98,
+      "query": "How should we handle AI vendor contracts?",
+      "latency": 0.0286,
+      "success": true,
+      "route": "rag_then_tool"
+    },
+    {
+      "i": 99,
+      "query": "Compare the internal policy with the EU AI Act.",
+      "latency": 0.0289,
+      "success": true,
+      "route": "rag_then_tool"
+    }
+  ]
+}
